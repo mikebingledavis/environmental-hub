@@ -79,7 +79,7 @@ window.ORG_GROUPS = [
     { n:"Western Regional Air Partnership (WRAP)", u:"https://westar.org/about-wrap/", c:"Regional", d:"Partnership of western states, tribes, federal land managers and EPA, administered by WESTAR since 2013, doing regional haze and emissions technical work." }
   ]},
   { name: "Industry & conservation groups", orgs: [
-    { n:"Petroleum Association of Wyoming", u:"https://pawyo.org/", c:"Casper", d:"Trade association representing oil and natural gas companies operating in Wyoming on legislative and regulatory issues." },
+    { n:"Petroleum Association of Wyoming", u:"https://pawyo.org/", x:{ u:"https://pawyo.org/issues/", t:"Where PAW stands: EOR & CCUS, public lands, flaring, taxes and more" }, c:"Casper", d:"Trade association representing oil and natural gas companies operating in Wyoming on legislative and regulatory issues." },
     { n:"Wyoming Mining Association", u:"https://www.wyomingmining.org/", c:"Cheyenne", d:"Trade association for Wyoming's coal, bentonite, trona, uranium and rare earth mining companies, covering policy, reclamation and mine safety." },
     { n:"Western Energy Alliance", u:"https://www.westernenergyalliance.org/", c:"Denver", d:"Trade association representing independent oil and natural gas companies in the western states on federal land and regulatory policy." },
     { n:"Wyoming Outdoor Council", u:"https://wyomingoutdoorcouncil.org/", c:"Lander", d:"Statewide conservation nonprofit, founded in 1967, that works on public lands, wildlife, air and water issues in Wyoming." },
